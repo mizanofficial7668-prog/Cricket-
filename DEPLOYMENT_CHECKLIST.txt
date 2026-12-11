@@ -1,0 +1,11 @@
+Before going live:
+[ ] Choose hosting (VPS / managed Node host)
+[ ] Choose HTTPS domain
+[ ] Set strong JWT_SECRET and ADMIN_PASSWORD
+[ ] Restrict CORS to your app domain
+[ ] Enable automated database backups
+[ ] Review and tighten tournament-role authorization
+[ ] Finish and test cricket scoring rules
+[ ] Test concurrent scorers on separate devices
+[ ] Set Android MainActivity HTTPS URL
+[ ] Build and sign release APK
