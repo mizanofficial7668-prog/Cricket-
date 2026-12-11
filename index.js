@@ -68,7 +68,7 @@ app.use('/api', (req, res) => res.status(404).json({ error: 'API endpoint not fo
 
 // Serve the existing CricketLive Pro web dashboard.
 app.use(express.static(WEB_DIR));
-(req, res) => res.send('Welcome'));
+('/', (req, res) => res.send('Welcome'));
 app.get('*', (req, res) => {
   const indexFile = path.join(WEB_DIR, 'index.html');
   if (fs.existsSync(indexFile)) return res.sendFile(indexFile);
