@@ -70,12 +70,6 @@ app.use('/api', (req, res) => res.status(404).json({ error: 'API endpoint not fo
 app.use(express.static(WEB_DIR));
 app.get('/', (req, res) =\> res.sendFile(path.join(WEB\_DIR, 'index.html'));
 
-app.get('*', (req, res) => {
-  const indexFile = path.join(WEB_DIR, 'index.html');
-  if (fs.existsSync(indexFile)) return res.sendFile(indexFile);
-  return res.status(404).send('CricketLive Pro web dashboard not found.');
-});
-
 // Consistent JSON error responses for API calls.
 app.use((err, req, res, next) => {
   console.error(err);
